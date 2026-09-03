@@ -1,1 +1,0 @@
-links QRs Billkernel 
